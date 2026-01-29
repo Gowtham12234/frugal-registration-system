@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.container {
+    width: 420px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.gender {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+}
+.terms {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.terms input {
+    width: auto;
+    margin-right: 8px;
+}
+
+.terms label {
+    margin: 0;
+    font-weight: normal;
+}
+
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+input.error-border, select.error-border {
+    border: 2px solid red;
+}
+
+#strength {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: not-allowed;
+}
+
+button:enabled {
+    cursor: pointer;
+    background-color: #28a745;
+}
+
+#successMessage {
+    color: green;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+#error,
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 8px;
+}
